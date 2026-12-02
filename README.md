@@ -30,16 +30,16 @@ O CRM tratava todo cliente igual: a mesma régua de e-mail, a mesma ligação de
 
 ![Curva de retenção](imagens/2-curva-de-retencao.png)
 
-**LTV.** Pela curva de receita, um cliente novo rende **R$ 126.950** (MRR de entrada de R$ 2.179 por 58,3 meses). A fórmula de uma linha, ARPA ÷ churn, dá R$ 103.856: **subestima em 22%**, porque supõe churn constante e ignora a expansão.
+**LTV.** Pela curva de receita, um cliente novo rende **R$ 126.950** (MRR de entrada de R$ 2.179 por 58,3 meses). A fórmula de uma linha, ARPA ÷ churn, dá R$ 103.856: **subestima em 22%**, porque supõe churn constante e ignora a expansão. A cauda depois do mês 24 é estimada; com outras janelas o LTV vai de R$ 127 mil a R$ 166 mil, e a janela usada é a mais conservadora.
 
-**O RFM clássico não previu o churn.** O segmento "em risco" do RFM (alto valor, sem compra há muito tempo) cancelou **menos** que a média nos dois testes: 11,5% contra 16,3% em 2025. Numa assinatura, ficar sem comprar não é sinal de saída. O que previu foi a saúde do cliente: **3 ou mais chamados ou 1 fatura atrasada em 6 meses**.
+**O RFM clássico não previu o churn.** O segmento "em risco" do RFM (alto valor, sem compra há muito tempo) não cancelou mais que a média em nenhum dos dois testes (13,6% e 11,5%, contra 22,8% e 16,3%), e nenhum segmento do RFM se afastou da média além do acaso (p-valor entre 0,17 e 0,98). Numa assinatura, ficar sem comprar não é sinal de saída. O que previu foi a saúde do cliente: **3 ou mais chamados ou 1 fatura atrasada em 6 meses**, com diferença significativa nos dois cortes (p-valor 0,018 e 0,034). A regra foi a melhor de 5 comparadas em 2024; as 5 estão em [`docs/resultados.md`](docs/resultados.md).
 
-| Teste de 2025 (12 meses depois) | Clientes | Cancelaram |
-| --- | ---: | ---: |
-| Com sinal de risco | 92 | **22,8%** |
-| Sem sinal de risco | 166 | 12,7% |
-| "Em risco" do RFM clássico | 26 | 11,5% |
-| Todos | 258 | 16,3% |
+| Teste de 2025 (12 meses depois) | Clientes | Cancelaram | p-valor |
+| --- | ---: | ---: | ---: |
+| Com sinal de risco | 92 | **22,8%** | 0,034 |
+| Sem sinal de risco | 166 | 12,7% | 0,034 |
+| "Em risco" do RFM clássico | 26 | 11,5% | 0,490 |
+| Todos | 258 | 16,3% | |
 
 Com 36% da base, o grupo com sinal concentrou **metade dos cancelamentos** (21 de 42).
 
@@ -60,8 +60,8 @@ Com 36% da base, o grupo com sinal concentrou **metade dos cancelamentos** (21 d
 
 **Três recomendações:**
 
-1. **Começar pelos 128 em risco**, que somam R$ 314 mil de MRR (34% da receita). No teste, esse grupo cancelou 1,8 vez mais que o resto.
-2. **Não usar o "em risco" do RFM** para a régua de retenção de assinatura: no teste, ele marcou os clientes mais fiéis. Recência de compra serve para escolher quem recebe oferta de **expansão** (campeões e leais).
+1. **Começar pelos 128 em risco**, que somam R$ 314 mil de MRR (34% da receita). No teste, esse grupo cancelou 1,8 vez mais que o resto. A lista do CRM já vem com eles primeiro, do maior MRR para o menor, para o CS começar pelas contas que mais pesam.
+2. **Não usar o "em risco" do RFM** para a régua de retenção de assinatura: no teste, ele não separou quem saiu de quem ficou. Recência de compra serve para escolher quem recebe oferta de **expansão** (campeões e leais).
 3. **Investigar as coortes de 2024**: retiveram 7,7 pontos a menos no mês 12 que as de 2023. Cruzar com canal, plano e time de onboarding daquele ano antes de repetir a mesma origem de clientes.
 
 Todos os números estão em [`docs/resultados.md`](docs/resultados.md), gerado pelo código.
@@ -74,7 +74,7 @@ source .venv/Scripts/activate        # Linux/macOS: source .venv/bin/activate
 pip install -r requirements.txt
 python -m coortes relatorio          # gráficos, lista do CRM e docs/resultados.md
 python -m coortes banco              # saida/novatech.db, para rodar sql/ no SQLite
-pytest -q                            # 17 testes: SQL igual ao pandas e saídas atualizadas
+pytest -q                            # 22 testes: SQL igual ao pandas e saídas atualizadas
 ```
 
 A lista do CRM usa o id externo `ID_NovaTech__c` das contas do [CRM de vendas](https://github.com/amaral-code/crm-sales-cloud-b2b) (projeto 02), então pode ser carregada com `sf data upsert bulk` num campo de segmento.
@@ -100,7 +100,7 @@ Customer analysis for NovaTech, a fictional B2B SaaS: **monthly acquisition coho
 
 **Solution.** Cohort = month of first invoice (45 cohorts, 562 customers); customer and revenue retention by month; LTV from the pooled curve with a geometric tail; RFM where a "purchase" is a won deal (new or expansion), since every active subscriber gets an invoice each month; health signals (support tickets and late payments in the previous 6 months). Segments were back-tested at 2024-11-30 and 2025-11-30 against who cancelled in the next 12 months; the risk rule was chosen on 2024 and only confirmed on 2025.
 
-**Result.** 72.7% of customers and 78.1% of revenue remain after 12 months; 2024 cohorts retained only 66.7%. Curve-based LTV is **R$ 126,950**, 22% above the one-line ARPA ÷ churn formula, which ignores expansion. **Classic RFM did not predict churn**: its "at risk" segment cancelled *less* than average (11.5% vs 16.3%). The health rule (3+ tickets or 1 late invoice in 6 months) did: 22.8% vs 12.7%, half of all cancellations in 36% of the base. Today 128 customers (R$ 314k MRR, 34% of revenue) carry the signal and go to Customer Success first.
+**Result.** 72.7% of customers and 78.1% of revenue remain after 12 months; 2024 cohorts retained only 66.7%. Curve-based LTV is **R$ 126,950**, 22% above the one-line ARPA ÷ churn formula, which ignores expansion. **Classic RFM did not predict churn**: its "at risk" segment did not cancel more than average (11.5% vs 16.3%), and no RFM segment differed from the rest beyond chance (p from 0.17 to 0.98). The health rule (3+ tickets or 1 late invoice in 6 months), best of 5 compared on 2024, did: 22.8% vs 12.7% (p = 0.034), half of all cancellations in 36% of the base. Today 128 customers (R$ 314k MRR, 34% of revenue) carry the signal and go to Customer Success first.
 
 ## Licença · License
 

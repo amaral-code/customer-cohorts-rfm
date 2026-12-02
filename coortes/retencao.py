@@ -3,7 +3,6 @@
 Coorte: mês da primeira fatura (igual ao mês da primeira assinatura em todos os 562 clientes).
 Mês k: k meses depois da entrada. Um cliente ativo tem uma fatura por mês.
 """
-import numpy as np
 import pandas as pd
 
 ULTIMO_MES = pd.Period("2026-11", "M")  # o gerador vai até 30/11/2026

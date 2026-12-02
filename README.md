@@ -1,5 +1,7 @@
 # Coortes, retenção e RFM · NovaTech
 
+[![CI](https://github.com/amaral-code/customer-cohorts-rfm/actions/workflows/ci.yml/badge.svg)](https://github.com/amaral-code/customer-cohorts-rfm/actions/workflows/ci.yml) [![Release](https://github.com/amaral-code/customer-cohorts-rfm/actions/workflows/release.yml/badge.svg)](https://github.com/amaral-code/customer-cohorts-rfm/actions/workflows/release.yml) [![Versão](https://img.shields.io/github/v/release/amaral-code/customer-cohorts-rfm)](https://github.com/amaral-code/customer-cohorts-rfm/releases)
+
 [English below](#english)
 
 Análise de clientes da NovaTech, uma SaaS B2B fictícia: **coortes por mês de entrada, curva de retenção, LTV estimado pela curva e segmentação RFM**, com uma ação de CRM para cada segmento e a lista pronta para importar no Salesforce. Cada cálculo existe em SQL e em pandas, e os testes provam que os dois dão o mesmo número. É o projeto 12 da série e usa os dados do [gerador](https://github.com/amaral-code/novatech-data-generator) (01, v1.1.0).
@@ -78,6 +80,16 @@ pytest -q                            # 22 testes: SQL igual ao pandas e saídas 
 ```
 
 A lista do CRM usa o id externo `ID_NovaTech__c` das contas do [CRM de vendas](https://github.com/amaral-code/crm-sales-cloud-b2b) (projeto 02), então pode ser carregada com `sf data upsert bulk` num campo de segmento.
+
+## CI/CD
+
+| Workflow | Quando | O que faz |
+| --- | --- | --- |
+| CI (`ci.yml`) | push e pull request | lint com ruff; testes (SQL igual ao pandas) e o relatório completo |
+| Release (`release.yml`) | tag `v*` | roda os testes de novo, gera a lista do CRM, o relatório e os gráficos e publica a release sozinho |
+| Dependabot | todo mês | pull request para atualizar actions e dependências; o CI decide se entra |
+
+Nova versão: `git tag vX.Y.Z && git push origin vX.Y.Z`.
 
 ## Estrutura
 

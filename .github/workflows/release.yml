@@ -1,0 +1,35 @@
+name: Release
+
+# CD: cada tag vX.Y.Z roda os testes de novo, gera os entregáveis e publica a release sozinha.
+# Entregável: a lista de clientes para o CRM, os gráficos e o relatório, gerados de novo na hora.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: pytest -q
+      # a lista do CRM gerada agora tem de ser a versionada (o relatório muda só a data)
+      - run: python -m coortes relatorio && git diff --exit-code entregas
+      - run: zip -qr graficos.zip imagens
+      # cria a release da tag com as notas dos commits; se ela já existe, só troca os arquivos
+      - name: Publicar a release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" entregas/segmentos_para_o_crm.csv docs/resultados.md graficos.zip --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" entregas/segmentos_para_o_crm.csv docs/resultados.md graficos.zip --title "$GITHUB_REF_NAME" --generate-notes --verify-tag
+          fi

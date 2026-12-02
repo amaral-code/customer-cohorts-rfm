@@ -26,7 +26,7 @@ def carregar() -> dict[str, pd.DataFrame]:
     """Cópias das tabelas usadas, com as datas como data (o gerador traz o chamado com hora)."""
     d = _gerado()
     out = {n: d[n][cols].copy() for n, cols in TABELAS.items()}
-    for n, df in out.items():
+    for df in out.values():
         for c in df.columns:
             if c.endswith(("_date", "_at")):
                 df[c] = pd.to_datetime(df[c])

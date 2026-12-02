@@ -1,0 +1,4 @@
+[tool.pytest.ini_options]
+# o pacote coortes fica na raiz, sem instalação
+pythonpath = ["."]
+testpaths = ["tests"]

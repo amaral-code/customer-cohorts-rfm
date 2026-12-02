@@ -1,0 +1,7 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# banco SQLite gerado por python -m coortes banco
+saida/

@@ -1,0 +1,5 @@
+# dados do projeto 01, versão fixada: os mesmos números em qualquer máquina
+novatech @ git+https://github.com/amaral-code/novatech-data-generator@v1.1.0
+seaborn==0.13.2
+matplotlib==3.11.2
+pytest==9.2.0

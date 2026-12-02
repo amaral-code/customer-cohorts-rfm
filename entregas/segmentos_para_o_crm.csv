@@ -1,0 +1,563 @@
+ID_NovaTech__c,Segmento,Time,Acao,MRR,Chamados_6m,Atrasos_6m,RFM
+ACC-000043,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,6833.5,1,1,233
+ACC-000500,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,6793.0,3,0,223
+ACC-000601,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,6339.0,4,2,233
+ACC-001137,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,5800.5,3,0,213
+ACC-000970,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,5565.0,3,1,323
+ACC-001225,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,5544.0,1,1,213
+ACC-000842,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,5503.0,5,0,213
+ACC-000896,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,5349.0,3,0,223
+ACC-000971,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,5257.5,3,1,213
+ACC-001024,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,5105.5,1,1,213
+ACC-001059,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,4966.5,5,1,213
+ACC-000048,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,4870.0,1,1,113
+ACC-000172,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,4842.5,6,1,113
+ACC-001280,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,4842.5,1,1,313
+ACC-000087,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,4815.0,3,0,113
+ACC-000030,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,4450.0,3,2,113
+ACC-001293,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,4450.0,2,1,313
+ACC-000808,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,4395.0,5,1,223
+ACC-001370,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,4395.0,5,0,313
+ACC-000014,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,4367.5,4,2,113
+ACC-000580,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,4355.5,0,1,113
+ACC-000910,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,4255.0,2,1,213
+ACC-000912,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,4255.0,4,1,213
+ACC-000363,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,4227.5,3,0,113
+ACC-000581,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,4032.5,4,1,223
+ACC-001311,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,4002.5,1,2,313
+ACC-001034,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,3977.5,1,1,213
+ACC-000858,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,3821.0,3,0,333
+ACC-000539,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,3743.5,3,0,223
+ACC-000669,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,3672.0,0,1,113
+ACC-000659,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,3658.5,3,1,123
+ACC-000439,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,3558.5,0,1,233
+ACC-000687,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,3551.0,4,0,113
+ACC-001286,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,3431.5,1,1,313
+ACC-001184,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,3151.5,4,0,213
+ACC-000636,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,3150.0,2,1,223
+ACC-001038,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,3150.0,3,0,323
+ACC-001224,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,3039.5,3,0,323
+ACC-001070,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,2952.0,4,1,213
+ACC-000160,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,2944.5,3,0,233
+ACC-000566,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,2876.5,2,1,113
+ACC-000001,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,2870.0,4,0,133
+ACC-001484,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,2870.0,0,1,313
+ACC-000853,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,2833.5,5,1,223
+ACC-000759,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,2761.0,1,1,223
+ACC-001337,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,2730.0,1,1,313
+ACC-001265,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,2535.0,4,0,312
+ACC-000603,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,2439.0,1,1,222
+ACC-001138,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,2413.0,3,0,322
+ACC-000360,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,2331.0,1,1,112
+ACC-000573,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,2315.5,4,0,222
+ACC-001155,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,2291.0,3,0,322
+ACC-000149,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,2243.5,3,0,132
+ACC-000841,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,2239.0,1,1,222
+ACC-000073,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,2135.0,6,1,122
+ACC-001046,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,2115.5,3,1,212
+ACC-001249,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,2091.0,4,0,312
+ACC-000006,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,2070.0,0,1,112
+ACC-000790,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,2070.0,0,1,212
+ACC-001050,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,2002.5,0,1,212
+ACC-000552,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1996.5,1,1,112
+ACC-000431,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1980.0,0,1,112
+ACC-001148,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1980.0,4,0,212
+ACC-001186,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1962.0,3,1,212
+ACC-000773,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1945.5,4,0,112
+ACC-001139,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1907.5,3,1,212
+ACC-000255,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1855.0,3,1,112
+ACC-000406,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1851.0,2,1,112
+ACC-000497,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1840.0,2,1,122
+ACC-000026,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1812.5,2,1,112
+ACC-000886,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1809.0,4,1,212
+ACC-001011,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1786.5,1,1,222
+ACC-000481,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1785.0,4,0,112
+ACC-001043,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1785.0,1,1,212
+ACC-000814,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1782.0,1,1,112
+ACC-001326,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1782.0,2,2,312
+ACC-001170,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1765.5,6,0,212
+ACC-000702,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1720.5,1,1,112
+ACC-000816,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1710.0,0,1,112
+ACC-001334,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1710.0,4,0,312
+ACC-000934,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1656.0,2,1,222
+ACC-000647,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1653.5,1,2,222
+ACC-000544,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1639.0,3,1,112
+ACC-000469,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1635.5,3,0,112
+ACC-000760,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1624.5,3,0,222
+ACC-000774,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1623.0,3,1,222
+ACC-000135,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1622.5,0,1,112
+ACC-001114,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1460.0,4,1,322
+ACC-000836,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1380.0,4,0,112
+ACC-000479,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1290.0,1,1,111
+ACC-000570,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1290.0,1,2,111
+ACC-000854,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1290.0,3,0,211
+ACC-001023,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1290.0,4,1,211
+ACC-001166,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1290.0,4,0,211
+ACC-001332,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1290.0,4,0,312
+ACC-001385,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1290.0,5,0,312
+ACC-001442,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1290.0,0,1,312
+ACC-000422,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1240.0,3,0,111
+ACC-000777,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1225.5,3,1,111
+ACC-000863,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1225.5,4,0,211
+ACC-000555,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1202.5,5,0,221
+ACC-001131,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1191.0,3,1,211
+ACC-000724,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1180.0,2,1,111
+ACC-001348,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1161.0,3,3,311
+ACC-001389,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1161.0,0,1,311
+ACC-001479,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1161.0,0,1,311
+ACC-000616,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1145.5,4,2,221
+ACC-000699,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1131.0,3,0,111
+ACC-000254,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1096.5,1,2,111
+ACC-000336,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1096.5,1,1,111
+ACC-000800,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1096.5,3,0,111
+ACC-001202,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1078.5,6,2,211
+ACC-001367,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,1076.5,1,2,311
+ACC-000622,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,991.0,4,0,111
+ACC-001085,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,957.5,4,0,211
+ACC-000718,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,936.0,2,1,221
+ACC-001246,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,889.0,5,0,211
+ACC-000865,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,490.0,1,1,211
+ACC-001110,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,490.0,0,1,211
+ACC-001199,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,490.0,4,0,211
+ACC-001317,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,490.0,1,1,311
+ACC-001477,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,490.0,1,1,311
+ACC-000652,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,465.5,1,1,111
+ACC-000346,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,441.0,2,1,111
+ACC-000371,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,441.0,0,1,111
+ACC-000672,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,441.0,4,1,111
+ACC-000556,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,416.5,3,0,111
+ACC-001414,Em risco,Customer Success,ligação do CS em até 7 dias: revisar os chamados abertos e a cobrança em atraso; plano de sucesso com dono e data,416.5,1,1,311
+ACC-000338,Campeões,Vendas (expansão),pedir indicação e estudo de caso; oferecer o próximo módulo com desconto de volume,7179.0,1,0,233
+ACC-000585,Campeões,Vendas (expansão),pedir indicação e estudo de caso; oferecer o próximo módulo com desconto de volume,6326.0,2,0,333
+ACC-000833,Campeões,Vendas (expansão),pedir indicação e estudo de caso; oferecer o próximo módulo com desconto de volume,6255.0,1,0,323
+ACC-001022,Campeões,Vendas (expansão),pedir indicação e estudo de caso; oferecer o próximo módulo com desconto de volume,5582.5,1,0,323
+ACC-001161,Campeões,Vendas (expansão),pedir indicação e estudo de caso; oferecer o próximo módulo com desconto de volume,4870.0,1,0,323
+ACC-000855,Campeões,Vendas (expansão),pedir indicação e estudo de caso; oferecer o próximo módulo com desconto de volume,3195.5,1,0,323
+ACC-000996,Campeões,Vendas (expansão),pedir indicação e estudo de caso; oferecer o próximo módulo com desconto de volume,2903.5,2,0,333
+ACC-000459,Campeões,Vendas (expansão),pedir indicação e estudo de caso; oferecer o próximo módulo com desconto de volume,2870.0,0,0,233
+ACC-000478,Campeões,Vendas (expansão),pedir indicação e estudo de caso; oferecer o próximo módulo com desconto de volume,2688.5,1,0,233
+ACC-000727,Campeões,Vendas (expansão),pedir indicação e estudo de caso; oferecer o próximo módulo com desconto de volume,2184.0,0,0,332
+ACC-000490,Campeões,Vendas (expansão),pedir indicação e estudo de caso; oferecer o próximo módulo com desconto de volume,1639.0,0,0,332
+ACC-000525,Campeões,Vendas (expansão),pedir indicação e estudo de caso; oferecer o próximo módulo com desconto de volume,1523.5,0,0,332
+ACC-000088,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,7060.0,0,0,113
+ACC-000413,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,6711.0,1,0,223
+ACC-000776,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,6435.0,0,0,223
+ACC-000325,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,6297.5,1,0,123
+ACC-000650,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,5968.0,1,0,123
+ACC-000700,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,5582.5,1,0,113
+ACC-000357,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,5578.0,1,0,113
+ACC-000557,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,5560.0,2,0,223
+ACC-000775,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,5545.0,0,0,223
+ACC-000618,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,5544.0,1,0,113
+ACC-001007,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,5525.5,1,0,213
+ACC-000531,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,5329.0,0,0,113
+ACC-001045,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,5284.0,2,0,213
+ACC-000154,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,5112.5,0,0,113
+ACC-000625,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,5112.5,0,0,113
+ACC-001120,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,5070.0,1,0,213
+ACC-000208,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,4969.5,0,0,113
+ACC-000008,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,4870.0,1,0,123
+ACC-000164,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,4870.0,1,0,113
+ACC-000809,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,4870.0,2,0,113
+ACC-000446,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,4849.0,0,0,123
+ACC-000828,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,4849.0,0,0,213
+ACC-001142,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,4810.0,0,0,213
+ACC-000895,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,4590.0,0,0,213
+ACC-000215,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,4450.0,1,0,113
+ACC-000317,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,4450.0,0,0,113
+ACC-000852,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,4320.0,0,0,213
+ACC-000201,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,4285.0,2,0,113
+ACC-000130,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,4255.0,0,0,123
+ACC-000952,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,4060.0,0,0,213
+ACC-000074,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,3977.5,0,0,113
+ACC-001077,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,3900.0,1,0,213
+ACC-001145,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,3900.0,0,0,213
+ACC-000510,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,3800.0,2,0,223
+ACC-000982,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,3794.0,0,0,213
+ACC-000609,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,3510.0,1,0,113
+ACC-000358,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,3296.5,0,0,123
+ACC-000767,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,3211.0,1,0,223
+ACC-001135,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,3167.5,0,0,213
+ACC-000988,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,2957.0,1,0,213
+ACC-000303,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,2944.0,1,0,133
+ACC-000258,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,2838.0,1,0,123
+ACC-000449,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,2835.5,0,0,123
+ACC-000674,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,2835.5,0,0,113
+ACC-000004,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,2766.5,2,0,113
+ACC-000236,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,2761.0,2,0,113
+ACC-000901,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,2736.5,1,0,213
+ACC-000843,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,2702.0,1,0,213
+ACC-001132,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,2677.5,0,0,213
+ACC-000646,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,2676.5,1,0,113
+ACC-001143,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,2655.0,0,0,213
+ACC-000098,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,2607.5,2,0,132
+ACC-001002,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,2562.0,1,0,322
+ACC-000928,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,2461.0,0,0,222
+ACC-001057,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,2439.0,1,0,322
+ACC-000930,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,2424.5,2,0,322
+ACC-000545,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,2401.0,0,0,232
+ACC-001065,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,2337.0,1,0,222
+ACC-000810,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,2180.0,1,0,222
+ACC-000958,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,1976.5,0,0,322
+ACC-000414,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,1966.5,2,0,232
+ACC-001087,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,1851.0,1,0,322
+ACC-001001,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,1840.0,0,0,222
+ACC-000658,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,1812.5,1,0,222
+ACC-000663,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,1730.0,1,0,232
+ACC-000637,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,1624.5,0,0,322
+ACC-000873,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,1600.0,0,0,222
+ACC-001187,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,1526.5,2,0,322
+ACC-000976,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,1516.5,1,0,322
+ACC-000654,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,1463.5,0,0,232
+ACC-000882,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,1290.0,0,0,321
+ACC-001121,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,985.0,0,0,321
+ACC-001153,Leais,Vendas (expansão),revisão de conta trimestral; mostrar o módulo que falta no pacote,985.0,0,0,321
+ACC-001420,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,6206.5,0,0,313
+ACC-001521,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,6031.0,0,0,313
+ACC-001467,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,5766.0,0,0,313
+ACC-001324,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,5595.5,1,0,313
+ACC-001347,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,5331.5,1,0,313
+ACC-001565,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,5210.0,0,0,313
+ACC-001352,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,4870.0,1,0,313
+ACC-001464,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,4675.0,0,0,313
+ACC-001444,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,4529.5,0,0,313
+ACC-001425,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,4450.0,1,0,313
+ACC-001344,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,4230.0,0,0,313
+ACC-001242,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,3865.0,1,0,313
+ACC-001318,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,3862.0,1,0,313
+ACC-001394,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,3705.0,0,0,313
+ACC-001399,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,3705.0,1,0,313
+ACC-001428,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,3429.0,0,0,313
+ACC-001402,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,3337.5,0,0,313
+ACC-001445,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,3255.5,0,0,313
+ACC-001285,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,3252.0,0,0,313
+ACC-001253,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,3211.0,1,0,313
+ACC-001198,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,2885.5,2,0,313
+ACC-001563,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,2756.5,0,0,313
+ACC-001296,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,2657.0,1,0,313
+ACC-001369,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,2655.0,0,0,313
+ACC-001393,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,2652.0,0,0,312
+ACC-001351,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,2474.0,0,0,312
+ACC-001451,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,2418.0,0,0,312
+ACC-001486,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,2356.5,2,0,312
+ACC-001488,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,2326.5,0,0,312
+ACC-001259,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,2272.5,1,0,312
+ACC-001403,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,2235.0,0,0,312
+ACC-001410,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,2218.5,0,0,312
+ACC-001227,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,2091.0,0,0,312
+ACC-001439,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,2070.0,0,0,312
+ACC-001237,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,2040.0,1,0,312
+ACC-001392,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,2040.0,0,0,312
+ACC-001306,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,2021.0,0,0,312
+ACC-001553,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1986.5,0,0,312
+ACC-001268,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1932.0,1,0,312
+ACC-001502,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1911.0,0,0,312
+ACC-001432,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1900.5,1,0,312
+ACC-001594,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1851.0,0,0,312
+ACC-001387,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1840.0,2,0,312
+ACC-001441,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1812.5,2,0,312
+ACC-001476,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1786.5,0,0,312
+ACC-001386,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1717.5,1,0,312
+ACC-001510,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1689.0,0,0,312
+ACC-001236,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1585.0,0,0,312
+ACC-001536,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1380.0,1,0,312
+ACC-001541,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1380.0,1,0,312
+ACC-001381,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1331.0,0,0,312
+ACC-001279,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1290.0,0,0,312
+ACC-001284,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1290.0,0,0,312
+ACC-001309,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1290.0,0,0,312
+ACC-001375,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1290.0,0,0,312
+ACC-001388,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1290.0,2,0,312
+ACC-001395,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1290.0,0,0,312
+ACC-001431,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1290.0,0,0,312
+ACC-001498,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1290.0,2,0,312
+ACC-001550,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1290.0,0,0,312
+ACC-001197,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1225.5,1,0,311
+ACC-001247,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1225.5,0,0,311
+ACC-001380,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1225.5,1,0,311
+ACC-001406,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1225.5,2,0,311
+ACC-001409,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1225.5,2,0,311
+ACC-001483,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1225.5,0,0,311
+ACC-001270,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1161.0,0,0,311
+ACC-001290,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1161.0,2,0,311
+ACC-001256,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1096.5,2,0,311
+ACC-001304,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1096.5,0,0,311
+ACC-001434,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,1096.5,0,0,311
+ACC-001300,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,861.0,1,0,311
+ACC-001310,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,819.0,0,0,311
+ACC-001301,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,490.0,0,0,311
+ACC-001371,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,490.0,0,0,311
+ACC-001459,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,490.0,0,0,311
+ACC-001470,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,490.0,0,0,311
+ACC-001538,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,490.0,0,0,311
+ACC-001557,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,490.0,0,0,311
+ACC-001448,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,441.0,0,0,311
+ACC-001297,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,416.5,0,0,311
+ACC-001435,Promissores,Customer Success,onboarding guiado nos 90 dias e meta de uso; checar adoção no dia 30,416.5,0,0,311
+ACC-000491,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,2439.0,1,0,122
+ACC-000117,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,2396.5,1,0,122
+ACC-000031,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,2347.5,1,0,112
+ACC-001157,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,2337.0,2,0,212
+ACC-000021,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,2245.5,0,0,112
+ACC-001228,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,2206.5,0,0,212
+ACC-000221,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,2180.0,1,0,112
+ACC-000322,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,2115.5,0,0,112
+ACC-000318,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,2051.0,0,0,122
+ACC-000005,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,2040.0,1,0,112
+ACC-001093,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1980.0,0,0,212
+ACC-001000,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1966.5,1,0,212
+ACC-000121,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1965.0,2,0,112
+ACC-000883,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1812.5,0,0,212
+ACC-000846,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1786.5,1,0,212
+ACC-000503,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1715.0,0,0,112
+ACC-000693,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1715.0,0,0,112
+ACC-000527,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1710.0,0,0,112
+ACC-000028,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1689.0,0,0,122
+ACC-000394,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1624.5,2,0,112
+ACC-000311,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1518.0,1,0,112
+ACC-000417,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1516.5,0,0,112
+ACC-000387,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1380.0,0,0,122
+ACC-000753,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1380.0,0,0,112
+ACC-000341,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1306.5,1,0,112
+ACC-000291,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1290.0,0,0,111
+ACC-000335,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1290.0,0,0,111
+ACC-000475,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1290.0,0,0,111
+ACC-000504,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1290.0,2,0,111
+ACC-000536,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1290.0,2,0,111
+ACC-000623,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1290.0,0,0,111
+ACC-000673,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1290.0,1,0,111
+ACC-000739,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1290.0,1,0,111
+ACC-000782,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1290.0,2,0,111
+ACC-000787,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1290.0,2,0,111
+ACC-000911,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1290.0,1,0,211
+ACC-000916,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1290.0,1,0,211
+ACC-000923,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1290.0,0,0,211
+ACC-001158,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1290.0,1,0,211
+ACC-001169,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1290.0,0,0,211
+ACC-001177,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1290.0,0,0,211
+ACC-001250,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1290.0,0,0,212
+ACC-001146,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1246.5,1,0,211
+ACC-001062,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1240.0,1,0,211
+ACC-001081,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1240.0,0,0,211
+ACC-000243,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1225.5,0,0,111
+ACC-000392,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1225.5,0,0,111
+ACC-000645,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1225.5,1,0,111
+ACC-000758,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1225.5,1,0,111
+ACC-000813,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1225.5,0,0,211
+ACC-000831,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1225.5,1,0,211
+ACC-000859,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1225.5,1,0,211
+ACC-000919,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1225.5,0,0,211
+ACC-000977,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1225.5,1,0,211
+ACC-000998,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1225.5,0,0,211
+ACC-001029,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1225.5,0,0,211
+ACC-001107,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1225.5,1,0,211
+ACC-001108,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1225.5,2,0,211
+ACC-000574,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1180.0,1,0,111
+ACC-000015,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1161.0,1,0,111
+ACC-000147,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1161.0,1,0,111
+ACC-000655,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1161.0,0,0,111
+ACC-000756,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1161.0,2,0,111
+ACC-000874,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1161.0,0,0,211
+ACC-001212,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1161.0,0,0,211
+ACC-000426,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1145.5,1,0,111
+ACC-001204,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1121.0,2,0,211
+ACC-000917,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1111.0,2,0,211
+ACC-000137,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1096.5,2,0,111
+ACC-000218,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1096.5,1,0,111
+ACC-000521,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1096.5,1,0,111
+ACC-000867,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1096.5,2,0,211
+ACC-000757,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1052.0,1,0,221
+ACC-000401,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1040.0,1,0,121
+ACC-000127,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1015.5,1,0,121
+ACC-000310,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,1015.5,0,0,111
+ACC-000754,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,966.5,2,0,111
+ACC-000214,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,910.0,1,0,111
+ACC-001013,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,885.5,2,0,211
+ACC-000838,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,840.0,2,0,211
+ACC-000372,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,822.5,0,0,111
+ACC-000350,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,490.0,0,0,111
+ACC-000399,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,490.0,0,0,111
+ACC-000509,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,490.0,1,0,111
+ACC-000651,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,490.0,1,0,111
+ACC-000890,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,490.0,1,0,211
+ACC-000913,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,490.0,2,0,211
+ACC-000987,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,490.0,1,0,211
+ACC-001109,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,490.0,0,0,211
+ACC-000779,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,465.5,1,0,111
+ACC-001018,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,465.5,2,0,211
+ACC-000327,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,441.0,0,0,111
+ACC-001208,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,441.0,1,0,211
+ACC-000136,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,416.5,1,0,111
+ACC-000989,Hibernando,Marketing,nutrição por e-mail com casos do mesmo setor; convite para webinar,416.5,0,0,211
+ACC-000003,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000012,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000013,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000016,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000035,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000039,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000045,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000050,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000053,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000055,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000057,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000070,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000078,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000083,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000094,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000097,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000101,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000102,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000103,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000106,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000108,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000119,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000124,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000126,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000134,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000138,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000139,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000146,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000148,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000162,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000174,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000180,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000184,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000197,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000199,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000202,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000207,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000212,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000220,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000222,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000226,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000227,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000228,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000230,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000234,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000237,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000264,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000268,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000270,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000272,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000274,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000277,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000279,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000282,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000286,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000293,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000304,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000319,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000323,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000329,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000331,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000332,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000339,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000342,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000345,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000351,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000352,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000365,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000366,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000367,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000390,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000391,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000393,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000397,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000403,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000412,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000421,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000427,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000430,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000437,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000441,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000443,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000452,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000453,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000460,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000465,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000470,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000492,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000493,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000494,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000499,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000508,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000512,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000515,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000519,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000520,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000523,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000530,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000540,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000548,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000558,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000565,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000572,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000575,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000589,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000597,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000598,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000600,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000607,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000612,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000614,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000624,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000662,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000664,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000666,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000676,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000686,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000688,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000694,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000707,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000714,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000716,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000722,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000725,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000733,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000740,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000747,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000766,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000772,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000781,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000796,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000797,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000812,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000819,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000821,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000825,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000848,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000868,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000892,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000898,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000903,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000906,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000931,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000939,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000940,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000949,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000954,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000957,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000973,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-000995,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-001017,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-001058,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-001060,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-001061,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-001074,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-001078,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-001105,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-001112,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-001156,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-001162,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-001174,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-001183,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-001189,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-001194,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-001201,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-001206,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-001214,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-001217,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-001252,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-001302,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-001314,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,
+ACC-001378,Perdidos,Marketing,"pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto",0.0,,,

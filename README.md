@@ -24,7 +24,7 @@ O CRM tratava todo cliente igual: a mesma régua de e-mail, a mesma ligação de
 
 **Por que a compra é o negócio ganho, e não a fatura:** numa assinatura, todo cliente ativo recebe uma fatura por mês, então recência e frequência de fatura não separam ninguém.
 
-**Teste antes de usar:** os segmentos foram calculados em 30/11/2024 e em 30/11/2025, e comparados com quem cancelou nos 12 meses seguintes. A regra de risco foi escolhida no corte de 2024 e só **confirmada** no de 2025, sem ajuste.
+**Teste antes de usar:** os segmentos foram calculados em 30/11/2024 e em 30/11/2025, e comparados com quem cancelou nos 12 meses seguintes. A regra de risco é a de maior razão no corte de 2024. **Não foi um teste cego:** na exploração, os dois cortes e as regras candidatas foram vistos juntos, então o de 2025 mostra que o padrão se repete, mas não é uma confirmação independente.
 
 ## Resultado
 
@@ -34,7 +34,7 @@ O CRM tratava todo cliente igual: a mesma régua de e-mail, a mesma ligação de
 
 **LTV.** Pela curva de receita, um cliente novo rende **R$ 126.950** (MRR de entrada de R$ 2.179 por 58,3 meses). A fórmula de uma linha, ARPA ÷ churn, dá R$ 103.856: **subestima em 22%**, porque supõe churn constante e ignora a expansão. A cauda depois do mês 24 é estimada; com outras janelas o LTV vai de R$ 127 mil a R$ 166 mil, e a janela usada é a mais conservadora.
 
-**O RFM clássico não previu o churn.** O segmento "em risco" do RFM (alto valor, sem compra há muito tempo) não cancelou mais que a média em nenhum dos dois testes (13,6% e 11,5%, contra 22,8% e 16,3%), e nenhum segmento do RFM se afastou da média além do acaso (p-valor entre 0,17 e 0,98). Numa assinatura, ficar sem comprar não é sinal de saída. O que previu foi a saúde do cliente: **3 ou mais chamados ou 1 fatura atrasada em 6 meses**, com diferença significativa nos dois cortes (p-valor 0,018 e 0,034). A regra foi a melhor de 5 comparadas em 2024; as 5 estão em [`docs/resultados.md`](docs/resultados.md).
+**O RFM clássico não previu o churn.** O segmento "em risco" do RFM (alto valor, sem compra há muito tempo) não cancelou mais que a média em nenhum dos dois testes (13,6% e 11,5%, contra 22,8% e 16,3%), e nenhum segmento do RFM se afastou da média além do acaso (p-valor entre 0,17 e 0,98). Numa assinatura, ficar sem comprar não é sinal de saída. O que previu foi a saúde do cliente: **3 ou mais chamados ou 1 fatura atrasada em 6 meses**, com diferença nos dois cortes (p-valor 0,018 e 0,034). Esses p-valores são otimistas: não descontam a escolha entre várias regras nem o fato de 2025 já ter sido visto. Confirmar de verdade pede clientes novos. A regra foi a melhor de 5 comparadas em 2024; as 5 estão em [`docs/resultados.md`](docs/resultados.md).
 
 | Teste de 2025 (12 meses depois) | Clientes | Cancelaram | p-valor |
 | --- | ---: | ---: | ---: |
@@ -110,7 +110,7 @@ Customer analysis for NovaTech, a fictional B2B SaaS: **monthly acquisition coho
 
 **Problem.** The CRM treated every customer the same. Nobody knew how long a customer stays, what one is really worth, or who will leave before they do.
 
-**Solution.** Cohort = month of first invoice (45 cohorts, 562 customers); customer and revenue retention by month; LTV from the pooled curve with a geometric tail; RFM where a "purchase" is a won deal (new or expansion), since every active subscriber gets an invoice each month; health signals (support tickets and late payments in the previous 6 months). Segments were back-tested at 2024-11-30 and 2025-11-30 against who cancelled in the next 12 months; the risk rule was chosen on 2024 and only confirmed on 2025.
+**Solution.** Cohort = month of first invoice (45 cohorts, 562 customers); customer and revenue retention by month; LTV from the pooled curve with a geometric tail; RFM where a "purchase" is a won deal (new or expansion), since every active subscriber gets an invoice each month; health signals (support tickets and late payments in the previous 6 months). Segments were back-tested at 2024-11-30 and 2025-11-30 against who cancelled in the next 12 months; the risk rule has the highest ratio on 2024, but this was not a blind test: both dates and all candidate rules were seen together during exploration, so 2025 shows the pattern repeats rather than independently confirming it, and the p-values are optimistic.
 
 **Result.** 72.7% of customers and 78.1% of revenue remain after 12 months; 2024 cohorts retained only 66.7%. Curve-based LTV is **R$ 126,950**, 22% above the one-line ARPA ÷ churn formula, which ignores expansion. **Classic RFM did not predict churn**: its "at risk" segment did not cancel more than average (11.5% vs 16.3%), and no RFM segment differed from the rest beyond chance (p from 0.17 to 0.98). The health rule (3+ tickets or 1 late invoice in 6 months), best of 5 compared on 2024, did: 22.8% vs 12.7% (p = 0.034), half of all cancellations in 36% of the base. Today 128 customers (R$ 314k MRR, 34% of revenue) carry the signal and go to Customer Success first.
 

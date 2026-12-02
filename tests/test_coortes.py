@@ -88,7 +88,7 @@ def test_rfm_classico_nao_previu_o_churn(d):
         assert t.loc["Alto valor parado", "taxa"] < t.loc["Todos", "taxa"]
 
 
-def test_sinal_de_risco_confirmado_no_ano_seguinte(d):
+def test_sinal_de_risco_se_repete_no_ano_seguinte(d):
     t = F.tabela_do_teste(d, pd.Timestamp("2025-11-30"))
     assert (t.loc["Com sinal de risco", ["clientes", "cancelaram"]].tolist() == [92, 21])
     assert (t.loc["Sem sinal de risco", ["clientes", "cancelaram"]].tolist() == [166, 21])

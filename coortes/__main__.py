@@ -68,11 +68,12 @@ def resultados_md(d: dict) -> str:
                f"{pct(r.taxa_sem)} | {br(r.razao, 2)}x | {pct(r.captura)} |" for g, r in F.candidatas(d).iterrows()]
     linhas += ["", "## Teste: quem cancelou nos 12 meses seguintes", "",
                "p-valor: teste z de duas proporções do grupo contra todos os outros clientes do corte. Abaixo de 0,05, "
-               "a diferença dificilmente é acaso.", ""]
+               "a diferença dificilmente é acaso. Para o sinal de risco o p-valor é otimista: os dois cortes e as regras candidatas "
+               "foram vistos juntos na exploração, e ele não desconta essa escolha.", ""]
     for corte in ("2024-11-30", "2025-11-30"):
         t = F.tabela_do_teste(d, pd.Timestamp(corte))
-        linhas += [f"Corte em {pd.Timestamp(corte):%d/%m/%Y}" + (" (a regra de risco foi escolhida aqui)" if corte.startswith("2024")
-                   else " (confirmação, sem mexer na regra)") + ":", "",
+        linhas += [f"Corte em {pd.Timestamp(corte):%d/%m/%Y}" + (" (critério de escolha da regra)" if corte.startswith("2024")
+                   else " (mesma regra; não é teste cego)") + ":", "",
                    "| Grupo | Clientes | Cancelaram | Taxa | p-valor |", "| --- | ---: | ---: | ---: | ---: |"]
         linhas += [f"| {g} | {int(r.clientes)} | {int(r.cancelaram)} | {pct(r.taxa)} | "
                    f"{br(r.p_valor, 3) if pd.notna(r.p_valor) else ''} |" for g, r in t.iterrows()]

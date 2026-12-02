@@ -9,7 +9,8 @@ R e M em tercis entre os clientes ativos.
 
 Risco não vem do RFM: no teste de 2025, o "em risco" clássico (alto valor, sem compra recente)
 não cancelou mais que a média, e nenhum segmento do RFM se afastou do acaso. Vem de sinais de saúde nos 6 meses antes do corte, numa regra
-escolhida no corte de 2024 e confirmada no de 2025.
+que é a de maior razão no corte de 2024 e se repete no de 2025. Não é teste cego: os dois cortes
+foram vistos juntos na exploração, então os p-valores são otimistas.
 """
 import math
 

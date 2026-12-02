@@ -58,9 +58,9 @@ Cinco regras com chamados e atrasos nos 6 meses antes do corte. Critério: a mai
 
 ## Teste: quem cancelou nos 12 meses seguintes
 
-p-valor: teste z de duas proporções do grupo contra todos os outros clientes do corte. Abaixo de 0,05, a diferença dificilmente é acaso.
+p-valor: teste z de duas proporções do grupo contra todos os outros clientes do corte. Abaixo de 0,05, a diferença dificilmente é acaso. Para o sinal de risco o p-valor é otimista: os dois cortes e as regras candidatas foram vistos juntos na exploração, e ele não desconta essa escolha.
 
-Corte em 30/11/2024 (a regra de risco foi escolhida aqui):
+Corte em 30/11/2024 (critério de escolha da regra):
 
 | Grupo | Clientes | Cancelaram | Taxa | p-valor |
 | --- | ---: | ---: | ---: | ---: |
@@ -73,7 +73,7 @@ Corte em 30/11/2024 (a regra de risco foi escolhida aqui):
 | Sem sinal de risco | 113 | 20 | 17,7% | 0,018 |
 | Todos | 162 | 37 | 22,8% |  |
 
-Corte em 30/11/2025 (confirmação, sem mexer na regra):
+Corte em 30/11/2025 (mesma regra; não é teste cego):
 
 | Grupo | Clientes | Cancelaram | Taxa | p-valor |
 | --- | ---: | ---: | ---: | ---: |

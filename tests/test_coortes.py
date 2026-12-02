@@ -129,3 +129,38 @@ def test_resultados_md_versionado_e_atual(d):
 def test_graficos_existem():
     for n in ("1-mapa-de-coortes", "2-curva-de-retencao", "3-segmentos", "4-teste-do-risco"):
         assert (RAIZ / "imagens" / f"{n}.png").stat().st_size > 20_000
+
+
+# ---------- rigor: acaso, escolha da regra e sensibilidade ----------
+
+def test_p_valor_do_teste_z():
+    # 21 de 92 contra 21 de 166: z = 2,12
+    assert round(F.p_valor(21, 92, 21, 166), 3) == 0.034
+    assert F.p_valor(10, 100, 10, 100) == pytest.approx(1.0)
+
+
+def test_nenhum_segmento_do_rfm_se_afasta_do_acaso(d):
+    for corte in ("2024-11-30", "2025-11-30"):
+        t = F.tabela_do_teste(d, pd.Timestamp(corte))
+        rfm = t.drop(index=["Com sinal de risco", "Sem sinal de risco", "Todos"])
+        assert (rfm["p_valor"] > 0.05).all(), corte
+
+
+def test_sinal_de_risco_significativo_nos_dois_cortes(d):
+    p = [F.tabela_do_teste(d, pd.Timestamp(c)).loc["Com sinal de risco", "p_valor"] for c in ("2024-11-30", "2025-11-30")]
+    assert [round(x, 3) for x in p] == [0.018, 0.034]
+
+
+def test_regra_escolhida_e_a_melhor_de_2024(d):
+    c = F.candidatas(d)
+    assert len(c) == 5 and c[c["marca"] <= 0.5]["razao"].idxmax() == F.ESCOLHIDA
+    # e é a mesma regra que o RFM usa
+    df = F.rfm(d, pd.Timestamp("2024-11-30"))
+    assert (F.CANDIDATAS[F.ESCOLHIDA](df["chamados_6m"], df["atrasos_6m"]) == df["sinal_de_risco"]).all()
+
+
+def test_ltv_escolhido_e_o_mais_conservador(d):
+    s = R.sensibilidade_ltv(d)
+    lt = R.ltv(d)
+    assert s["ltv"].idxmin() == "meses 12 a 24" and s["ltv"].min() == pytest.approx(lt["ltv_curva"])
+    assert lt["ltv_formula"] < s["ltv"].min()

@@ -74,6 +74,20 @@ def ltv(d: dict) -> dict:
     return out
 
 
+def sensibilidade_ltv(d: dict, janelas=((6, 18), (12, 24), (12, 30), (18, 30))) -> pd.DataFrame:
+    """LTV de receita com a cauda estimada em outras janelas. A escolhida (12 a 24) é a mais baixa."""
+    c = curva(d)
+    s = c["receita"]
+    mrr = ltv(d)["mrr_entrada"]
+    linhas = []
+    for ini, fim in janelas:
+        sobrevive = (s[fim] / s[ini]) ** (1 / (fim - ini))
+        meses = s.loc[:fim].sum() + s[fim] * sobrevive / (1 - sobrevive)
+        linhas.append({"janela": f"meses {ini} a {fim}", "coortes_no_fim": int(c.loc[fim, "coortes"]),
+                       "meses": meses, "ltv": mrr * meses})
+    return pd.DataFrame(linhas).set_index("janela")
+
+
 def _churn_medio(d: dict) -> float:
     """Saídas ÷ clientes-mês no período inteiro (definição do projeto 01): 172 ÷ 8.199."""
     s = d["subscriptions"].groupby("account_id")["status"].apply(lambda x: (x == "ativa").sum())

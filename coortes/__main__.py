@@ -51,17 +51,31 @@ def resultados_md(d: dict) -> str:
                f"| Fórmula ARPA ÷ churn (churn constante, sem expansão) | {br(lt['meses_formula'], 1)} | R$ {br(lt['ltv_formula'])} |",
                "", f"MRR médio de entrada: R$ {br(lt['mrr_entrada'], 2)}. Clientes ficam {br(lt['meses_clientes'], 1)} meses "
                f"em média pela curva; a receita dura mais porque quem fica compra mais módulos.", "",
-               "## Segmentos em 30/11/2026", "", "| Segmento | Clientes | MRR | Parte do MRR | Time | Ação |",
+               "Sensibilidade: a cauda (depois do fim da janela) muda com a janela usada para estimar a perda mensal. "
+               "A escolhida é a mais baixa, e a fórmula fica abaixo de todas.", "",
+               "| Janela da cauda | Coortes no fim | Meses de receita | LTV |", "| --- | ---: | ---: | ---: |"]
+    linhas += [f"| {j} | {int(r.coortes_no_fim)} | {br(r.meses, 1)} | R$ {br(r.ltv)} |"
+               for j, r in R.sensibilidade_ltv(d).iterrows()]
+    linhas += ["", "## Segmentos em 30/11/2026", "", "| Segmento | Clientes | MRR | Parte do MRR | Time | Ação |",
                "| --- | ---: | ---: | ---: | --- | --- |"]
     linhas += [f"| {s} | {int(r.clientes)} | R$ {br(r.mrr)} | {pct(r.parte_do_mrr)} | {r.time} | {r.acao} |"
                for s, r in seg.iterrows()]
-    linhas += ["", "## Teste: quem cancelou nos 12 meses seguintes", ""]
+    linhas += ["", "## Escolha da regra de risco (corte de 30/11/2024)", "",
+               "Cinco regras com chamados e atrasos nos 6 meses antes do corte. Critério: a maior razão entre a taxa de "
+               "cancelamento de quem tem o sinal e a de quem não tem, marcando no máximo metade da base.", "",
+               "| Regra | Marca | Com sinal | Sem sinal | Razão | Captura |", "| --- | ---: | ---: | ---: | ---: | ---: |"]
+    linhas += [f"| {g}{' (escolhida)' if g == F.ESCOLHIDA else ''} | {pct(r.marca)} | {pct(r.taxa_com)} | "
+               f"{pct(r.taxa_sem)} | {br(r.razao, 2)}x | {pct(r.captura)} |" for g, r in F.candidatas(d).iterrows()]
+    linhas += ["", "## Teste: quem cancelou nos 12 meses seguintes", "",
+               "p-valor: teste z de duas proporções do grupo contra todos os outros clientes do corte. Abaixo de 0,05, "
+               "a diferença dificilmente é acaso.", ""]
     for corte in ("2024-11-30", "2025-11-30"):
         t = F.tabela_do_teste(d, pd.Timestamp(corte))
         linhas += [f"Corte em {pd.Timestamp(corte):%d/%m/%Y}" + (" (a regra de risco foi escolhida aqui)" if corte.startswith("2024")
                    else " (confirmação, sem mexer na regra)") + ":", "",
-                   "| Grupo | Clientes | Cancelaram | Taxa |", "| --- | ---: | ---: | ---: |"]
-        linhas += [f"| {g} | {int(r.clientes)} | {int(r.cancelaram)} | {pct(r.taxa)} |" for g, r in t.iterrows()]
+                   "| Grupo | Clientes | Cancelaram | Taxa | p-valor |", "| --- | ---: | ---: | ---: | ---: |"]
+        linhas += [f"| {g} | {int(r.clientes)} | {int(r.cancelaram)} | {pct(r.taxa)} | "
+                   f"{br(r.p_valor, 3) if pd.notna(r.p_valor) else ''} |" for g, r in t.iterrows()]
         linhas.append("")
     return "\n".join(linhas) + "\n"
 

@@ -8,9 +8,11 @@ negócio ganho (novo ou expansão).
 R e M em tercis entre os clientes ativos.
 
 Risco não vem do RFM: no teste de 2025, o "em risco" clássico (alto valor, sem compra recente)
-cancelou MENOS que a média. Vem de sinais de saúde nos 6 meses antes do corte, numa regra
+não cancelou mais que a média, e nenhum segmento do RFM se afastou do acaso. Vem de sinais de saúde nos 6 meses antes do corte, numa regra
 escolhida no corte de 2024 e confirmada no de 2025.
 """
+import math
+
 import numpy as np
 import pandas as pd
 
@@ -109,12 +111,49 @@ def teste(d: dict, corte: pd.Timestamp) -> pd.DataFrame:
     return df
 
 
+def p_valor(a: int, n1: int, b: int, n2: int) -> float:
+    """Teste z de duas proporções (bicaudal): a chance de ver essa diferença se as taxas fossem iguais."""
+    p = (a + b) / (n1 + n2)
+    erro = math.sqrt(p * (1 - p) * (1 / n1 + 1 / n2))
+    z = (a / n1 - b / n2) / erro
+    return math.erfc(abs(z) / math.sqrt(2))
+
+
 def tabela_do_teste(d: dict, corte: pd.Timestamp) -> pd.DataFrame:
-    """Cancelamento em 12 meses por segmento do RFM e pelo sinal de risco."""
+    """Cancelamento em 12 meses por segmento do RFM e pelo sinal de risco.
+
+    p_valor compara o grupo com todos os outros clientes do corte.
+    """
     df = teste(d, corte)
     linhas = []
     for nome, grupo in [*df.groupby("segmento_rfm"), ("Com sinal de risco", df[df["sinal_de_risco"]]),
                         ("Sem sinal de risco", df[~df["sinal_de_risco"]]), ("Todos", df)]:
-        linhas.append({"grupo": nome, "clientes": len(grupo), "cancelaram": int(grupo["cancelou_em_12m"].sum()),
-                       "taxa": grupo["cancelou_em_12m"].mean()})
+        resto = df.drop(index=grupo.index)
+        a, n1 = int(grupo["cancelou_em_12m"].sum()), len(grupo)
+        linhas.append({"grupo": nome, "clientes": n1, "cancelaram": a, "taxa": grupo["cancelou_em_12m"].mean(),
+                       "p_valor": p_valor(a, n1, int(resto["cancelou_em_12m"].sum()), len(resto)) if len(resto) else None})
     return pd.DataFrame(linhas).set_index("grupo")
+
+
+# as regras comparadas no corte de 2024; a escolhida é a de maior razão entre a taxa de quem tem
+# o sinal e a de quem não tem, marcando no máximo metade da base (o CS não liga para todo mundo)
+CANDIDATAS = {
+    "2+ chamados ou 1 atraso": lambda c, a: (c >= 2) | (a >= 1),
+    "3+ chamados ou 1 atraso": lambda c, a: (c >= 3) | (a >= 1),
+    "2+ chamados e 1 atraso": lambda c, a: (c >= 2) & (a >= 1),
+    "4+ chamados ou 2 atrasos": lambda c, a: (c >= 4) | (a >= 2),
+    "2 de 3 sinais (2+ chamados, 4+ chamados, 1 atraso)": lambda c, a: ((c >= 2).astype(int) + (c >= 4).astype(int)
+                                                                       + (a >= 1).astype(int)) >= 2,
+}
+ESCOLHIDA = "3+ chamados ou 1 atraso"
+
+
+def candidatas(d: dict, corte: pd.Timestamp = pd.Timestamp("2024-11-30")) -> pd.DataFrame:
+    df = teste(d, corte)
+    linhas = []
+    for nome, regra in CANDIDATAS.items():
+        m = regra(df["chamados_6m"], df["atrasos_6m"])
+        com, sem = df.loc[m, "cancelou_em_12m"], df.loc[~m, "cancelou_em_12m"]
+        linhas.append({"regra": nome, "marca": m.mean(), "taxa_com": com.mean(), "taxa_sem": sem.mean(),
+                       "razao": com.mean() / sem.mean(), "captura": com.sum() / df["cancelou_em_12m"].sum()})
+    return pd.DataFrame(linhas).set_index("regra")

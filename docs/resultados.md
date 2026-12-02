@@ -24,6 +24,15 @@ Retenção de clientes no mês 12, por ano da coorte: 2023: 74,4%, 2024: 66,7%, 
 
 MRR médio de entrada: R$ 2.178,71. Clientes ficam 43,4 meses em média pela curva; a receita dura mais porque quem fica compra mais módulos.
 
+Sensibilidade: a cauda (depois do fim da janela) muda com a janela usada para estimar a perda mensal. A escolhida é a mais baixa, e a fórmula fica abaixo de todas.
+
+| Janela da cauda | Coortes no fim | Meses de receita | LTV |
+| --- | ---: | ---: | ---: |
+| meses 6 a 18 | 27 | 76,0 | R$ 165.661 |
+| meses 12 a 24 | 21 | 58,3 | R$ 126.950 |
+| meses 12 a 30 | 15 | 63,1 | R$ 137.494 |
+| meses 18 a 30 | 15 | 60,1 | R$ 130.987 |
+
 ## Segmentos em 30/11/2026
 
 | Segmento | Clientes | MRR | Parte do MRR | Time | Ação |
@@ -35,31 +44,45 @@ MRR médio de entrada: R$ 2.178,71. Clientes ficam 43,4 meses em média pela cur
 | Hibernando | 95 | R$ 120.034 | 12,9% | Marketing | nutrição por e-mail com casos do mesmo setor; convite para webinar |
 | Perdidos | 172 | R$ 0 | 0,0% | Marketing | pesquisa de saída e campanha de reconquista depois de 6 meses, só para quem saiu sem chamado crítico em aberto |
 
+## Escolha da regra de risco (corte de 30/11/2024)
+
+Cinco regras com chamados e atrasos nos 6 meses antes do corte. Critério: a maior razão entre a taxa de cancelamento de quem tem o sinal e a de quem não tem, marcando no máximo metade da base.
+
+| Regra | Marca | Com sinal | Sem sinal | Razão | Captura |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 2+ chamados ou 1 atraso | 45,1% | 28,8% | 18,0% | 1,60x | 56,8% |
+| 3+ chamados ou 1 atraso (escolhida) | 30,2% | 34,7% | 17,7% | 1,96x | 45,9% |
+| 2+ chamados e 1 atraso | 9,9% | 37,5% | 21,2% | 1,77x | 16,2% |
+| 4+ chamados ou 2 atrasos | 9,3% | 33,3% | 21,8% | 1,53x | 13,5% |
+| 2 de 3 sinais (2+ chamados, 4+ chamados, 1 atraso) | 13,0% | 38,1% | 20,6% | 1,85x | 21,6% |
+
 ## Teste: quem cancelou nos 12 meses seguintes
+
+p-valor: teste z de duas proporções do grupo contra todos os outros clientes do corte. Abaixo de 0,05, a diferença dificilmente é acaso.
 
 Corte em 30/11/2024 (a regra de risco foi escolhida aqui):
 
-| Grupo | Clientes | Cancelaram | Taxa |
-| --- | ---: | ---: | ---: |
-| Alto valor parado | 22 | 3 | 13,6% |
-| Campeões | 6 | 0 | 0,0% |
-| Hibernando | 66 | 15 | 22,7% |
-| Leais | 23 | 6 | 26,1% |
-| Promissores | 45 | 13 | 28,9% |
-| Com sinal de risco | 49 | 17 | 34,7% |
-| Sem sinal de risco | 113 | 20 | 17,7% |
-| Todos | 162 | 37 | 22,8% |
+| Grupo | Clientes | Cancelaram | Taxa | p-valor |
+| --- | ---: | ---: | ---: | ---: |
+| Alto valor parado | 22 | 3 | 13,6% | 0,269 |
+| Campeões | 6 | 0 | 0,0% | 0,174 |
+| Hibernando | 66 | 15 | 22,7% | 0,977 |
+| Leais | 23 | 6 | 26,1% | 0,689 |
+| Promissores | 45 | 13 | 28,9% | 0,255 |
+| Com sinal de risco | 49 | 17 | 34,7% | 0,018 |
+| Sem sinal de risco | 113 | 20 | 17,7% | 0,018 |
+| Todos | 162 | 37 | 22,8% |  |
 
 Corte em 30/11/2025 (confirmação, sem mexer na regra):
 
-| Grupo | Clientes | Cancelaram | Taxa |
-| --- | ---: | ---: | ---: |
-| Alto valor parado | 26 | 3 | 11,5% |
-| Campeões | 21 | 3 | 14,3% |
-| Hibernando | 112 | 18 | 16,1% |
-| Leais | 39 | 6 | 15,4% |
-| Promissores | 60 | 12 | 20,0% |
-| Com sinal de risco | 92 | 21 | 22,8% |
-| Sem sinal de risco | 166 | 21 | 12,7% |
-| Todos | 258 | 42 | 16,3% |
+| Grupo | Clientes | Cancelaram | Taxa | p-valor |
+| --- | ---: | ---: | ---: | ---: |
+| Alto valor parado | 26 | 3 | 11,5% | 0,490 |
+| Campeões | 21 | 3 | 14,3% | 0,796 |
+| Hibernando | 112 | 18 | 16,1% | 0,937 |
+| Leais | 39 | 6 | 15,4% | 0,870 |
+| Promissores | 60 | 12 | 20,0% | 0,373 |
+| Com sinal de risco | 92 | 21 | 22,8% | 0,034 |
+| Sem sinal de risco | 166 | 21 | 12,7% | 0,034 |
+| Todos | 258 | 42 | 16,3% |  |
 

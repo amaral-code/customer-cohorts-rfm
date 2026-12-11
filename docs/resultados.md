@@ -1,6 +1,6 @@
 # Resultados
 
-Gerado por `python -m coortes relatorio` em 02/12/2026, com os dados do gerador v1.1.0.
+Gerado por `python -m coortes relatorio` em 10/12/2026, com os dados do gerador v1.1.0.
 
 ## Retenção
 
@@ -19,19 +19,21 @@ Retenção de clientes no mês 12, por ano da coorte: 2023: 74,4%, 2024: 66,7%, 
 
 | | Meses de receita | LTV |
 | --- | ---: | ---: |
-| Curva de receita (com expansão) | 58,3 | R$ 126.950 |
+| Curva de receita (com expansão) | 50,3 | R$ 109.634 |
 | Fórmula ARPA ÷ churn (churn constante, sem expansão) | 47,7 | R$ 103.856 |
 
-MRR médio de entrada: R$ 2.178,71. Clientes ficam 43,4 meses em média pela curva; a receita dura mais porque quem fica compra mais módulos.
+MRR médio de entrada: R$ 2.178,71. Clientes ficam 40,5 meses em média pela curva, nos primeiros 10 anos; a receita dura mais porque quem fica compra mais módulos.
+
+A cauda para em 10 anos: em bases de 14 anos do gerador, a perda mensal de receita dobra depois do mês 96 (de 1,3% para 2,7%), quando o cliente já tem todos os módulos. Até o infinito, a cauda superestimava 17% ([`experimentos/cauda_ltv.py`](../experimentos/cauda_ltv.py)).
 
 Sensibilidade: a cauda (depois do fim da janela) muda com a janela usada para estimar a perda mensal. A escolhida é a mais baixa, e a fórmula fica abaixo de todas.
 
 | Janela da cauda | Coortes no fim | Meses de receita | LTV |
 | --- | ---: | ---: | ---: |
-| meses 6 a 18 | 27 | 76,0 | R$ 165.661 |
-| meses 12 a 24 | 21 | 58,3 | R$ 126.950 |
-| meses 12 a 30 | 15 | 63,1 | R$ 137.494 |
-| meses 18 a 30 | 15 | 60,1 | R$ 130.987 |
+| meses 6 a 18 | 27 | 58,1 | R$ 126.615 |
+| meses 12 a 24 | 21 | 50,3 | R$ 109.634 |
+| meses 12 a 30 | 15 | 52,7 | R$ 114.844 |
+| meses 18 a 30 | 15 | 51,5 | R$ 112.184 |
 
 ## Segmentos em 30/11/2026
 

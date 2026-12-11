@@ -40,8 +40,8 @@ def test_ano_de_2024_reteve_menos(d):
 
 def test_ltv_pela_curva_conta_a_expansao(d):
     lt = R.ltv(d)
-    assert round(lt["ltv_curva"]) == 126_950 and round(lt["ltv_formula"]) == 103_856
-    assert round(lt["meses_clientes"], 1) == 43.4 and round(lt["meses_receita"], 1) == 58.3
+    assert round(lt["ltv_curva"]) == 109_634 and round(lt["ltv_formula"]) == 103_856
+    assert round(lt["meses_clientes"], 1) == 40.5 and round(lt["meses_receita"], 1) == 50.3
     assert lt["perda_mensal_receita"] < lt["perda_mensal_clientes"]  # quem fica compra mais
 
 
@@ -166,7 +166,6 @@ def test_ltv_escolhido_e_o_mais_conservador(d):
     assert lt["ltv_formula"] < s["ltv"].min()
 
 
-@pytest.mark.xfail(strict=True, reason="achado: a cauda vai até o infinito, e depois de 6 anos a perda acelera")
 def test_ltv_para_em_10_anos(d):
     # em 3 bases de 14 anos, a perda de receita sai de 1,3% ao mês (meses 12 a 24) para 2,7% (meses 96 a 150):
     # a cauda até o infinito superestima 17%, a de 10 anos erra -8% (resultados/cauda_ltv.csv)

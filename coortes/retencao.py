@@ -9,6 +9,10 @@ ULTIMO_MES = pd.Period("2026-11", "M")  # o gerador vai até 30/11/2026
 # a cauda da curva usa a perda mensal média dos meses 12 a 24: depois do mês 24 restam
 # menos de 21 coortes, e no mês 36 só 9, poucas para a curva andar sozinha
 INICIO_CAUDA, FIM_CURVA = 12, 24
+# a cauda para em 10 anos: em bases de 14 anos do gerador, a perda de receita passa de 1,3% ao mês (meses 12 a 24)
+# para 2,7% (96 a 150), quando o cliente já tem todos os módulos. Até o infinito, a cauda superestimava 17%;
+# até 10 anos, erra -8% (experimentos/cauda_ltv.py)
+HORIZONTE_MESES = 120
 
 
 def _faturas(d: dict) -> pd.DataFrame:
@@ -47,11 +51,18 @@ def curva(d: dict) -> pd.DataFrame:
     return pd.DataFrame(linhas).set_index("k")
 
 
+def _meses(s: pd.Series, ini: int, fim: int) -> tuple[float, float]:
+    """(meses esperados até o horizonte, perda mensal da cauda): curva observada até fim, depois cauda geométrica."""
+    sobrevive = (s[fim] / s[ini]) ** (1 / (fim - ini))
+    cauda = s[fim] * sum(sobrevive ** j for j in range(1, HORIZONTE_MESES - fim + 1))
+    return s.loc[:fim].sum() + cauda, 1 - sobrevive
+
+
 def ltv(d: dict) -> dict:
     """LTV de receita de um cliente novo: MRR de entrada × meses de receita esperados pela curva.
 
     Até o mês 24 a curva observada; depois, cauda geométrica com a perda mensal média dos meses
-    12 a 24 (clientes e receita, cada um com a sua).
+    12 a 24 (clientes e receita, cada um com a sua), até o mês 120.
     """
     c = curva(d)
     f = _faturas(d)
@@ -59,10 +70,8 @@ def ltv(d: dict) -> dict:
     out = {"mrr_entrada": mrr_entrada}
     for nome in ("clientes", "receita"):
         s = c[nome]
-        sobrevive = (s[FIM_CURVA] / s[INICIO_CAUDA]) ** (1 / (FIM_CURVA - INICIO_CAUDA))
-        cauda = s[FIM_CURVA] * sobrevive / (1 - sobrevive)
-        meses = s.loc[:FIM_CURVA].sum() + cauda
-        out[f"perda_mensal_{nome}"] = 1 - sobrevive
+        meses, perda = _meses(s, INICIO_CAUDA, FIM_CURVA)
+        out[f"perda_mensal_{nome}"] = perda
         out[f"meses_{nome}"] = meses
     # LTV pela curva de receita: já conta a expansão e as saídas
     out["ltv_curva"] = mrr_entrada * out["meses_receita"]
@@ -80,8 +89,7 @@ def sensibilidade_ltv(d: dict, janelas=((6, 18), (12, 24), (12, 30), (18, 30))) 
     mrr = ltv(d)["mrr_entrada"]
     linhas = []
     for ini, fim in janelas:
-        sobrevive = (s[fim] / s[ini]) ** (1 / (fim - ini))
-        meses = s.loc[:fim].sum() + s[fim] * sobrevive / (1 - sobrevive)
+        meses, _ = _meses(s, ini, fim)
         linhas.append({"janela": f"meses {ini} a {fim}", "coortes_no_fim": int(c.loc[fim, "coortes"]),
                        "meses": meses, "ltv": mrr * meses})
     return pd.DataFrame(linhas).set_index("janela")

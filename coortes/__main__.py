@@ -50,7 +50,10 @@ def resultados_md(d: dict) -> str:
                f"| Curva de receita (com expansão) | {br(lt['meses_receita'], 1)} | R$ {br(lt['ltv_curva'])} |",
                f"| Fórmula ARPA ÷ churn (churn constante, sem expansão) | {br(lt['meses_formula'], 1)} | R$ {br(lt['ltv_formula'])} |",
                "", f"MRR médio de entrada: R$ {br(lt['mrr_entrada'], 2)}. Clientes ficam {br(lt['meses_clientes'], 1)} meses "
-               f"em média pela curva; a receita dura mais porque quem fica compra mais módulos.", "",
+               f"em média pela curva, nos primeiros 10 anos; a receita dura mais porque quem fica compra mais módulos.", "",
+               "A cauda para em 10 anos: em bases de 14 anos do gerador, a perda mensal de receita dobra depois do "
+               "mês 96 (de 1,3% para 2,7%), quando o cliente já tem todos os módulos. Até o infinito, a cauda "
+               "superestimava 17% ([`experimentos/cauda_ltv.py`](../experimentos/cauda_ltv.py)).", "",
                "Sensibilidade: a cauda (depois do fim da janela) muda com a janela usada para estimar a perda mensal. "
                "A escolhida é a mais baixa, e a fórmula fica abaixo de todas.", "",
                "| Janela da cauda | Coortes no fim | Meses de receita | LTV |", "| --- | ---: | ---: | ---: |"]

@@ -1,0 +1,12 @@
+medida,valor
+"perda mensal de receita, meses 12 a 24",0.0127
+"perda mensal de receita, meses 24 a 48",0.0132
+"perda mensal de receita, meses 48 a 72",0.011
+"perda mensal de receita, meses 72 a 96",0.0172
+"perda mensal de receita, meses 96 a 150",0.027
+"meses de receita, verdade (observado + cauda tardia)",66.2
+"meses de receita, cauda até o infinito",77.2
+"meses de receita, cauda até 10 anos",60.8
+erro da cauda até o infinito,0.167
+erro da cauda até 10 anos,-0.081
+último mês observado (clientes: 41),150

@@ -164,3 +164,26 @@ def test_ltv_escolhido_e_o_mais_conservador(d):
     lt = R.ltv(d)
     assert s["ltv"].idxmin() == "meses 12 a 24" and s["ltv"].min() == pytest.approx(lt["ltv_curva"])
     assert lt["ltv_formula"] < s["ltv"].min()
+
+
+@pytest.mark.xfail(strict=True, reason="achado: a cauda vai até o infinito, e depois de 6 anos a perda acelera")
+def test_ltv_para_em_10_anos(d):
+    # em 3 bases de 14 anos, a perda de receita sai de 1,3% ao mês (meses 12 a 24) para 2,7% (meses 96 a 150):
+    # a cauda até o infinito superestima 17%, a de 10 anos erra -8% (resultados/cauda_ltv.csv)
+    c = R.curva(d)["receita"]
+    lt = R.ltv(d)
+    sobrevive = 1 - lt["perda_mensal_receita"]
+    dez_anos = c.loc[:24].sum() + sum(c[24] * sobrevive ** j for j in range(1, 120 - 24 + 1))
+    assert round(lt["meses_receita"], 1) == round(dez_anos, 1)
+
+
+def test_sinal_de_risco_vale_em_clientes_nunca_vistos():
+    # teste cego: 10 bases novas (seeds 1 a 10), dois cortes cada, regra fixa escolhida na seed 42
+    t = pd.read_csv(RAIZ / "resultados" / "teste_cego.csv")
+    cego = t[t["seed"] != 42]
+    for regra, minimo in [("sinal de risco", 15), ("RFM alto valor parado", 0)]:
+        g = cego[cego["regra"] == regra]
+        assert len(g) == 20
+        assert (g["taxa_marcados"] > g["taxa_resto"]).sum() >= minimo
+    # o RFM clássico não passa do acaso em nenhum dos 20
+    assert (cego[cego["regra"] == "RFM alto valor parado"]["p_valor"] >= 0.05).all()
